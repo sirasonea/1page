@@ -9,6 +9,8 @@
   --line: #e4e6eb;
   --accent: #3b5bfd;
   --accent-soft: #e9edff;
+  --orange: #f97316;
+  --green: #16a34a;
   --card: #ffffff;
   --shadow: 0 6px 24px rgba(20, 24, 40, 0.06);
   --radius: 16px;
@@ -24,6 +26,8 @@
   --line: #262a33;
   --accent: #7b93ff;
   --accent-soft: #1e2440;
+  --orange: #fb923c;
+  --green: #4ade80;
   --card: #1a1d24;
   --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
 }
@@ -95,7 +99,9 @@ img { max-width: 100%; display: block; }
 .hero__inner { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: 48px; }
 .eyebrow { color: var(--accent); font-weight: 700; margin-bottom: 12px; }
 .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.25; font-weight: 800; letter-spacing: -0.02em; }
-.hero h1 em { font-style: normal; color: var(--accent); }
+.hero h1 em { font-style: normal; }
+.hero h1 .hl-orange { color: var(--orange); }
+.hero h1 .hl-green { color: var(--green); }
 .hero__lead { margin-top: 20px; font-size: 1.1rem; color: var(--text-sub); max-width: 34em; }
 .hero__cta { margin-top: 32px; display: flex; gap: 12px; flex-wrap: wrap; }
 .hero__photo { display: flex; justify-content: center; }
