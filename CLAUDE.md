@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A single-page personal promotion/introduction homepage (Korean). Purely static: no build step, no package manager, no backend, no database. Keep it that way — the owner explicitly wants an intro page only, with no DB integration. Contact is via `mailto:` and external social links, not a form.
 
+## Deployment
+
+Vercel is connected to the GitHub repo `https://github.com/sirasonea/1page` (branch `main`) and deploys automatically on every push. When the owner asks to "deploy" (배포) or "push" (푸시), the job is only: commit and `git push origin main` to GitHub. Never run the Vercel CLI, deploy anywhere else, or enable GitHub Pages. Git auth is set up through GitHub CLI (`/opt/anaconda3/bin/gh`, `gh auth setup-git`), so `git push` needs no credentials.
+
 ## Running
 
 Open `index.html` directly in a browser, or serve the folder for a closer-to-production check:
