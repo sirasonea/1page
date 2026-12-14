@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홍길동 | Personal Homepage</title>
+  <meta name="description" content="홍길동의 개인 소개 페이지입니다." />
+  <!-- SNS 공유용 미리보기 -->
+  <meta property="og:title" content="홍길동 | Personal Homepage" />
+  <meta property="og:description" content="문제를 단순하게 풀어내는 사람, 홍길동입니다." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== 상단 내비게이션 ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">GILDONG<span>.</span></a>
+      <nav>
+        <ul class="nav__menu" id="navMenu">
+          <li><a href="#about">소개</a></li>
+          <li><a href="#skills">역량</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#career">경력</a></li>
+          <li><a href="#contact">연락처</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="다크 모드 전환">◐</button>
+        <button class="icon-btn nav__burger" id="navBurger" aria-label="메뉴 열기">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow">안녕하세요 👋</p>
+          <h1>문제를 <em>단순하게</em> 풀어내는<br />사람, 홍길동입니다.</h1>
+          <p class="hero__lead">
+            기획부터 개발까지, 사용자가 실제로 쓰고 싶어하는 서비스를 만듭니다.
+            꾸준히 배우고 기록하며 성장하고 있습니다.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+            <a href="#contact" class="btn btn--ghost">연락하기</a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <!-- 프로필 사진: images/profile.jpg 를 넣고 아래 div를 <img src="images/profile.jpg" alt="홍길동 프로필"> 로 바꾸세요 -->
+          <div class="avatar" aria-hidden="true">홍</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal"><span>01</span> 소개</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              저는 <strong>사람과 기술 사이의 연결</strong>에 관심이 많습니다.
+              복잡한 요구사항을 정리해 누구나 이해할 수 있는 구조로 만들고,
+              그것을 직접 구현하는 과정을 즐깁니다.
+            </p>
+            <p>
+              현재는 웹 서비스 개발과 데이터 분석을 공부하며 작은 프로젝트들을 꾸준히 완성해 나가고 있습니다.
+              함께 일하고 싶은 사람, 믿고 맡길 수 있는 사람이 되는 것이 목표입니다.
+            </p>
+          </div>
+          <ul class="about__facts">
+            <li><span>이름</span>홍길동</li>
+            <li><span>지역</span>서울, 대한민국</li>
+            <li><span>학력</span>○○대학교 컴퓨터공학과</li>
+            <li><span>관심사</span>웹 개발 · UX · 데이터</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal"><span>02</span> 역량</h2>
+        <div class="cards cards--3">
+          <article class="card reveal">
+            <div class="card__icon">💻</div>
+            <h3>개발</h3>
+            <p>HTML, CSS, JavaScript로 반응형 웹을 만들고, React와 Node.js를 학습하고 있습니다.</p>
+            <ul class="tags"><li>HTML/CSS</li><li>JavaScript</li><li>React</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🎨</div>
+            <h3>디자인</h3>
+            <p>사용자 흐름을 먼저 생각하고, Figma로 화면을 설계한 뒤 개발로 옮깁니다.</p>
+            <ul class="tags"><li>Figma</li><li>UI/UX</li><li>프로토타이핑</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">📊</div>
+            <h3>데이터</h3>
+            <p>Python과 Excel로 데이터를 정리·시각화하고 인사이트를 찾는 일을 좋아합니다.</p>
+            <ul class="tags"><li>Python</li><li>Excel</li><li>시각화</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal"><span>03</span> 프로젝트</h2>
+        <div class="cards cards--3">
+          <article class="project reveal">
+            <div class="project__thumb" style="--hue: 220">A</div>
+            <div class="project__body">
+              <h3>스터디 플래너</h3>
+              <p>팀 스터디 일정과 진도를 한눈에 관리하는 웹 앱.</p>
+              <ul class="tags"><li>JavaScript</li><li>LocalStorage</li></ul>
+              <a href="#" class="link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__thumb" style="--hue: 160">B</div>
+            <div class="project__body">
+              <h3>동네 맛집 지도</h3>
+              <p>공공데이터를 활용해 지역 맛집을 지도 위에 시각화.</p>
+              <ul class="tags"><li>Python</li><li>지도 API</li></ul>
+              <a href="#" class="link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__thumb" style="--hue: 20">C</div>
+            <div class="project__body">
+              <h3>개인 홈페이지</h3>
+              <p>지금 보고 계신 이 페이지. 순수 HTML/CSS/JS로 제작.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+              <a href="#" class="link">자세히 보기 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAREER ===== -->
+    <section class="section section--alt" id="career">
+      <div class="container">
+        <h2 class="section__title reveal"><span>04</span> 경력 · 활동</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <time>2026 — 현재</time>
+            <h3>○○ 스타트업 · 프론트엔드 인턴</h3>
+            <p>사내 관리자 페이지 UI 개선, 컴포넌트 정리로 개발 속도 향상에 기여.</p>
+          </li>
+          <li class="reveal">
+            <time>2025</time>
+            <h3>△△ 해커톤 · 우수상</h3>
+            <p>4인 팀 리더로 48시간 동안 지역 커뮤니티 서비스 기획·개발.</p>
+          </li>
+          <li class="reveal">
+            <time>2024</time>
+            <h3>□□ 개발 동아리 · 운영진</h3>
+            <p>주간 스터디 운영 및 신입 부원 대상 웹 기초 강의 진행.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <h2>함께 이야기 나눠요</h2>
+        <p>협업, 프로젝트 제안, 가벼운 커피챗 모두 환영합니다.</p>
+        <a href="mailto:hello@example.com" class="btn btn--primary btn--lg">hello@example.com</a>
+        <ul class="socials">
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://blog.naver.com/" target="_blank" rel="noopener">Blog</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> 홍길동. All rights reserved.</div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="맨 위로">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
